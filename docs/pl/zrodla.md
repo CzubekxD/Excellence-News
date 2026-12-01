@@ -4,7 +4,7 @@ Lista startowa jest w [`industry/sources.json`](../../industry/sources.json) i i
 
 Teksty po angielsku, francusku i hiszpańsku serwis streszcza po polsku; pełne treści zostają na stronach źródeł (domyślnie serwis pokazuje tylko streszczenie i link).
 
-## Lista startowa (37 źródeł)
+## Lista startowa (42 źródła)
 
 **Poziom** decyduje o progu wyboru: `T1` źródła z pierwszej ręki (instytucje, autorzy metod), `T1_5` uznani praktycy i eksperci, `T2` media branżowe (najwyższy próg, bo dużo szumu).
 
@@ -23,6 +23,7 @@ Teksty po angielsku, francusku i hiszpańsku serwis streszcza po polsku; pełne 
 | Progressa Lean | T1_5 | ES | https://www.progressalean.com/feed/ |
 | Katie Anderson (przywództwo, Toyota) | T1_5 | EN | https://kbjanderson.com/feed/ |
 | Pascal Dennis: Lean Systems | T1_5 | EN | https://blog.leansystems.org/feeds/posts/default?alt=rss |
+| Planet Lean (Lean Global Network) | T1_5 | EN | https://planet-lean.com/feed/ |
 | APQC (benchmarki procesów i kosztów) | T1 | EN | https://www.apqc.org/blog/rss.xml |
 
 ### Agile i Kanban
@@ -33,6 +34,7 @@ Teksty po angielsku, francusku i hiszpańsku serwis streszcza po polsku; pełne 
 | Mike Cohn: Mountain Goat Software | T1_5 | EN | https://www.mountaingoatsoftware.com/blog/rss |
 | Paweł Brodziński | T1_5 | PL | https://brodzinski.com/feed |
 | Karl Scotland: AvailAgility (Kanban, X-Matrix, Hoshin Kanri) | T1_5 | EN | https://availagility.co.uk/feed/ |
+| Martin Fowler (praktyki inżynierskie, Continuous Delivery) | T1_5 | EN | https://martinfowler.com/feed.atom |
 | Nave Blog (metryki przepływu) | T1_5 | EN | https://getnave.com/blog/feed/ |
 | Agile Spain | T1_5 | ES | https://agile-spain.org/feed/ |
 | OCTO Technology | T1_5 | FR | https://blog.octo.com/feed |
@@ -52,6 +54,7 @@ Teksty po angielsku, francusku i hiszpańsku serwis streszcza po polsku; pełne 
 | Źródło | Poziom | Język | Kanał |
 |---|---|---|---|
 | McKinsey Insights | T1 | EN | https://www.mckinsey.com/insights/rss |
+| Polski Instytut Ekonomiczny (przemysł, nearshoring, energia) | T1 | PL | https://pie.net.pl/feed/ |
 | CFO Dive (koszty, overheady, zakupy) | T2 | EN | https://www.cfodive.com/feeds/news/ |
 | Manager+ | T2 | PL | https://managerplus.pl/feed |
 
@@ -59,6 +62,8 @@ Teksty po angielsku, francusku i hiszpańsku serwis streszcza po polsku; pełne 
 
 | Źródło | Poziom | Język | Kanał |
 |---|---|---|---|
+| ISM (PMI, zakupy) | T1 | EN | https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/rss/ |
+| ASCM (S&OP, zapasy, odporność łańcucha) | T1 | EN | https://www.ascm.org/ascm-insights/rss/ |
 | Supply Chain Management Review | T2 | EN | https://www.scmr.com/rss/news |
 | Supply Chain Dive | T2 | EN | https://www.supplychaindive.com/feeds/news/ |
 | The Loadstar (fracht) | T2 | EN | https://theloadstar.com/feed/ |
@@ -81,7 +86,6 @@ Te źródła nie mają działającego kanału RSS. Można je dodać w panelu jak
 
 | Źródło | Dlaczego | Uwagi |
 |---|---|---|
-| Planet Lean (Lean Global Network) | studia przypadków Lean z całego świata | lista artykułów na stronie głównej |
 | trans.info | transport drogowy w Europie, stawki frachtowe, PL | ma też wersję polską; strona dynamiczna, może wymagać Jina Reader (płatny) |
 | Sernauto | hiszpański przemysł motoryzacyjny (dostawcy) | sekcja aktualności |
 | Agile Alliance | badania i konferencje Agile | blog i sekcja zasobów |
@@ -137,3 +141,5 @@ Wiele dobrych treści o Lean i OPEX przychodzi tylko e-mailem. Można je wysyła
 | Statistical Modeling (Andrew Gelman) | blog akademicki, ok. 2 wpisy dziennie; za dużo jak na limit modelu |
 | Minitab Blog, W. Edwards Deming Institute | kanały bez nowych wpisów od miesięcy |
 | Quality Digest | kanał główny bez tekstów o statystyce |
+| GUS, Eurostat, Destatis, INSEE | większość komunikatów poza zakresem (demografia, ceny, rolnictwo); zjadałyby limit modelu |
+| InfoQ, VDI Nachrichten | codziennie dużo tekstów, głównie IT i ogólna technika; Agile i produkcja to margines |

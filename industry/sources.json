@@ -793,6 +793,112 @@
       ],
       "site_fulltext": false,
       "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-planet-lean",
+      "name": "Planet Lean (Lean Global Network)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://planet-lean.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "ekspert",
+        "lean"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-martin-fowler",
+      "name": "Martin Fowler",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://martinfowler.com/feed.atom",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 720,
+      "tags": [
+        "ekspert",
+        "agile"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-pie",
+      "name": "Polski Instytut Ekonomiczny",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://pie.net.pl/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "instytucja",
+        "przemysł",
+        "PL"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-ism",
+      "name": "ISM (Institute for Supply Management)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/rss/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "instytucja",
+        "łańcuch dostaw"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-ascm",
+      "name": "ASCM (Association for Supply Chain Management)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.ascm.org/ascm-insights/rss/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "instytucja",
+        "łańcuch dostaw"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
     }
   ]
 }
